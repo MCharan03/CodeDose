@@ -1,5 +1,4 @@
 int val(char c){
-    int value;
     switch(c){
         case 'I':return 1;
         case 'V':return 5;
