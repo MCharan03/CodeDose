@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0014-longest-common-prefix](https://github.com/MCharan03/CodeDose/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/MCharan03/CodeDose/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/MCharan03/CodeDose/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/MCharan03/CodeDose/tree/main/0018-4sum/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0011-container-with-most-water](https://github.com/MCharan03/CodeDose/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/MCharan03/CodeDose/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/MCharan03/CodeDose/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/MCharan03/CodeDose/tree/main/0018-4sum/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -85,4 +87,5 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0015-3sum](https://github.com/MCharan03/CodeDose/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/MCharan03/CodeDose/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/MCharan03/CodeDose/tree/main/0018-4sum/) | Medium |
 <!---LeetCode Topics End-->
