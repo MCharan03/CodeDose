@@ -3,7 +3,6 @@
  */
  void backtrack(char *str,int pos,int open,int close,int n,char ***res,int *count,int *size){
     if(open==n && close==n){
-        
         if (*count==*size){
             (*size)*=2;
             *res = realloc(*res, (*size) * sizeof(char *));
