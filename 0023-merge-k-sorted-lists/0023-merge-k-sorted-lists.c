@@ -28,11 +28,16 @@ struct ListNode* merge(struct ListNode* list1,struct ListNode* list2){
     return res.next;
 }
 struct ListNode* mergeKLists(struct ListNode** lists, int listsSize) {
+    int interval=1;
     if(listsSize == 0)
-        return NULL;
-    struct ListNode *result=lists[0];
-    for(int i=1;i<listsSize;i++){
-        result=merge(result,lists[i]);
+    return NULL;
+    while(interval<listsSize){
+        int i=0;
+        while((i+interval)<listsSize){
+            lists[i]=merge(lists[i],lists[i+interval]);
+            i+=(interval*2);
+        }
+        interval*=2;
     }
-    return result;
+    return lists[0];
 }
