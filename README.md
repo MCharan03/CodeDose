@@ -31,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0023-merge-k-sorted-lists](https://github.com/MCharan03/CodeDose/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0024-swap-nodes-in-pairs](https://github.com/MCharan03/CodeDose/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/MCharan03/CodeDose/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
+| [0876-middle-of-the-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -84,6 +85,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MCharan03/CodeDose/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/MCharan03/CodeDose/tree/main/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MCharan03/CodeDose/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
