@@ -1,16 +1,16 @@
-# Definition for singly-linked list.
-# class ListNode(object):
-#     def __init__(self, val=0, next=None):
-#         self.val = val
-#         self.next = next
-
 class Solution(object):
     def isPalindrome(self, head):
-        if not head or not head.next:
-            return True
-        p=head
-        val=[]
-        while p:
-            val.append(p.val)
-            p=p.next
-        return val==val[::-1]
+        cur=head
+        prev=None
+        while cur:
+            cur.prev=prev
+            prev=cur
+            cur=cur.next
+        left=prev
+        right=head
+        while left and right:
+            if left.val!=right.val:
+                return False
+            left=left.prev
+            right=right.next
+        return True
