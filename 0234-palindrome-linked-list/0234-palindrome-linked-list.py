@@ -9,8 +9,8 @@ class Solution(object):
         if not head or not head.next:
             return True
         p=head
-        s=""
+        val=[]
         while p:
-            s=s+str(p.val)
+            val.append(p.val)
             p=p.next
-        return s==s[::-1]
+        return val==val[::-1]
