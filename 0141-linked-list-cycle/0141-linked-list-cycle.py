@@ -6,11 +6,12 @@
 
 class Solution(object):
     def hasCycle(self, head):
-        s=set()
-        ptr=head
-        while ptr:
-            if ptr in s:
+        s=head
+        f=head
+        while f and f.next:
+            s=s.next
+            f=f.next.next
+            if s == f:
                 return True
-            s.add(ptr)
-            ptr=ptr.next
+             
         return False
