@@ -6,6 +6,8 @@
 
 class Solution(object):
     def hasCycle(self, head):
+        if head is None:
+            return False
         s=head
         f=head
         while f and f.next:
