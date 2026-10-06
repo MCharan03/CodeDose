@@ -13,7 +13,7 @@ class Solution(object):
             f=f.next.next
             if s == f:
                 break
-        if f is None or f.next is None:
+        else:
             return None
         s=head
         while s!=f:
