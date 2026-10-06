@@ -6,7 +6,7 @@
  * };
  */
 struct ListNode *detectCycle(struct ListNode *head) {
-    struct ListNode *s=head;
+    struct ListNode*s=head;
     struct ListNode*f=head;
     while(f!=NULL && f->next!=NULL){
         s=s->next;
