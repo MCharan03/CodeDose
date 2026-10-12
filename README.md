@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0018-4sum](https://github.com/MCharan03/CodeDose/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MCharan03/CodeDose/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/MCharan03/CodeDose/tree/main/0027-remove-element/) | Easy |
+| [0817-linked-list-components](https://github.com/MCharan03/CodeDose/tree/main/0817-linked-list-components/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -25,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0141-linked-list-cycle](https://github.com/MCharan03/CodeDose/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/MCharan03/CodeDose/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/MCharan03/CodeDose/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0817-linked-list-components](https://github.com/MCharan03/CodeDose/tree/main/0817-linked-list-components/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -39,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0160-intersection-of-two-linked-lists](https://github.com/MCharan03/CodeDose/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0817-linked-list-components](https://github.com/MCharan03/CodeDose/tree/main/0817-linked-list-components/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/MCharan03/CodeDose/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Math
