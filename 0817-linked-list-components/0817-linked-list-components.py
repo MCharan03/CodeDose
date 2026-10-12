@@ -5,11 +5,13 @@
 #         self.next = next
 class Solution(object):
     def numComponents(self, head, nums):
-        s=set(nums)
+        nums=set(nums)
         p=head
         c=0
         while p:
-            if p.val in s and (p.next is None or p.next.val not in s):
+            if p.val in nums:
                 c=c+1
+                while p.next and p.next.val in nums:
+                    p=p.next
             p=p.next
         return c
