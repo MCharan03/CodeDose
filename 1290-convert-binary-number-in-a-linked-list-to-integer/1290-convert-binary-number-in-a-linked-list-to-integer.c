@@ -6,7 +6,7 @@
  * };
  */
 int getDecimalValue(struct ListNode* head) {
-    int sum=0,c=0;
+    int sum=0,c=-1;
     struct ListNode* ptr=head;
     while(ptr!=NULL){
         c++;
@@ -14,7 +14,7 @@ int getDecimalValue(struct ListNode* head) {
     }
     ptr=head;
     while (ptr!=NULL){
-        sum+=(pow(2,c-1))*(ptr->val);
+        sum+=(pow(2,c))*(ptr->val);
         c--;
         ptr=ptr->next;
     }
