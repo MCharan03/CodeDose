@@ -1,9 +1,9 @@
 class Solution(object):
     def removeDuplicates(self, s):
-        c = []
+        stack = []
         for i in s:
-            if not c or c[-1] != i:
-                c.append(i)
-            elif c and c[-1] == i:
-                c.pop()
-        return "".join(c)
+            if stack and stack[-1] == i:
+                stack.pop()
+            else:
+                stack.append(i)
+        return "".join(stack)
