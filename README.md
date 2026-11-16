@@ -79,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MCharan03/CodeDose/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/MCharan03/CodeDose/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MCharan03/CodeDose/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/MCharan03/CodeDose/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -140,6 +141,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0234-palindrome-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MCharan03/CodeDose/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/MCharan03/CodeDose/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -190,4 +192,5 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/MCharan03/CodeDose/tree/main/2390-removing-stars-from-a-string/) | Medium |
 <!---LeetCode Topics End-->
