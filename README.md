@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MCharan03/CodeDose/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/MCharan03/CodeDose/tree/main/0027-remove-element/) | Easy |
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
+| [0739-daily-temperatures](https://github.com/MCharan03/CodeDose/tree/main/0739-daily-temperatures/) | Medium |
 | [0817-linked-list-components](https://github.com/MCharan03/CodeDose/tree/main/0817-linked-list-components/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -143,6 +144,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0020-valid-parentheses](https://github.com/MCharan03/CodeDose/tree/main/0020-valid-parentheses/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
+| [0739-daily-temperatures](https://github.com/MCharan03/CodeDose/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/MCharan03/CodeDose/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MCharan03/CodeDose/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1544-make-the-string-great](https://github.com/MCharan03/CodeDose/tree/main/1544-make-the-string-great/) | Easy |
@@ -199,4 +201,8 @@ Collection of LeetCode questions to ace the coding interview!
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/MCharan03/CodeDose/tree/main/0844-backspace-string-compare/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/MCharan03/CodeDose/tree/main/2390-removing-stars-from-a-string/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0739-daily-temperatures](https://github.com/MCharan03/CodeDose/tree/main/0739-daily-temperatures/) | Medium |
 <!---LeetCode Topics End-->
