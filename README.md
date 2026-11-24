@@ -55,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0009-palindrome-number](https://github.com/MCharan03/CodeDose/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/MCharan03/CodeDose/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/MCharan03/CodeDose/tree/main/0013-roman-to-integer/) | Easy |
+| [0029-divide-two-integers](https://github.com/MCharan03/CodeDose/tree/main/0029-divide-two-integers/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/MCharan03/CodeDose/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -205,4 +206,8 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0739-daily-temperatures](https://github.com/MCharan03/CodeDose/tree/main/0739-daily-temperatures/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0029-divide-two-integers](https://github.com/MCharan03/CodeDose/tree/main/0029-divide-two-integers/) | Medium |
 <!---LeetCode Topics End-->
