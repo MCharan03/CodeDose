@@ -143,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/MCharan03/CodeDose/tree/main/0020-valid-parentheses/) | Easy |
+| [0225-implement-stack-using-queues](https://github.com/MCharan03/CodeDose/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
 | [0739-daily-temperatures](https://github.com/MCharan03/CodeDose/tree/main/0739-daily-temperatures/) | Medium |
@@ -195,6 +196,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/MCharan03/CodeDose/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0707-design-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0707-design-linked-list/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -210,4 +212,8 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/MCharan03/CodeDose/tree/main/0029-divide-two-integers/) | Medium |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/MCharan03/CodeDose/tree/main/0225-implement-stack-using-queues/) | Easy |
 <!---LeetCode Topics End-->
