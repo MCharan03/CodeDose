@@ -1,14 +1,14 @@
 class Solution(object):
     def countStudents(self, students, sandwiches):
-        counts = [0, 0]
-        for student in students:
-            counts[student] += 1
-        remaining = len(sandwiches)
-        for sandwich in sandwiches:
-            if counts[sandwich] == 0:
-                break
-            if remaining == 0:
-                break
-            counts[sandwich] -= 1
-            remaining -= 1
-        return remaining
+        students.reverse()
+        sandwiches.reverse()
+        count = 0
+        while students and count < len(students):
+            if students[-1] == sandwiches[-1]:
+                students.pop()
+                sandwiches.pop()
+                count = 0
+            else:
+                students.insert(0, students.pop())
+                count += 1
+        return len(students)
