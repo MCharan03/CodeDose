@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0739-daily-temperatures](https://github.com/MCharan03/CodeDose/tree/main/0739-daily-temperatures/) | Medium |
 | [0817-linked-list-components](https://github.com/MCharan03/CodeDose/tree/main/0817-linked-list-components/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MCharan03/CodeDose/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/MCharan03/CodeDose/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -206,6 +207,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/MCharan03/CodeDose/tree/main/0844-backspace-string-compare/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MCharan03/CodeDose/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/MCharan03/CodeDose/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/MCharan03/CodeDose/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -220,4 +222,5 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/MCharan03/CodeDose/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MCharan03/CodeDose/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/MCharan03/CodeDose/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 <!---LeetCode Topics End-->
