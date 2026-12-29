@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0018-4sum](https://github.com/MCharan03/CodeDose/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MCharan03/CodeDose/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/MCharan03/CodeDose/tree/main/0027-remove-element/) | Easy |
+| [0150-evaluate-reverse-polish-notation](https://github.com/MCharan03/CodeDose/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
 | [0739-daily-temperatures](https://github.com/MCharan03/CodeDose/tree/main/0739-daily-temperatures/) | Medium |
 | [0817-linked-list-components](https://github.com/MCharan03/CodeDose/tree/main/0817-linked-list-components/) | Medium |
@@ -58,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0012-integer-to-roman](https://github.com/MCharan03/CodeDose/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/MCharan03/CodeDose/tree/main/0013-roman-to-integer/) | Easy |
 | [0029-divide-two-integers](https://github.com/MCharan03/CodeDose/tree/main/0029-divide-two-integers/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/MCharan03/CodeDose/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/MCharan03/CodeDose/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -145,6 +147,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/MCharan03/CodeDose/tree/main/0020-valid-parentheses/) | Easy |
+| [0150-evaluate-reverse-polish-notation](https://github.com/MCharan03/CodeDose/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/MCharan03/CodeDose/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
