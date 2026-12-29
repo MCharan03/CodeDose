@@ -148,6 +148,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/MCharan03/CodeDose/tree/main/0020-valid-parentheses/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MCharan03/CodeDose/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0155-min-stack](https://github.com/MCharan03/CodeDose/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/MCharan03/CodeDose/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0682-baseball-game](https://github.com/MCharan03/CodeDose/tree/main/0682-baseball-game/) | Easy |
@@ -202,6 +203,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/MCharan03/CodeDose/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/MCharan03/CodeDose/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0707-design-linked-list](https://github.com/MCharan03/CodeDose/tree/main/0707-design-linked-list/) | Medium |
 ## Simulation
