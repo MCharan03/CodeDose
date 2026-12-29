@@ -1,25 +1,20 @@
 from collections import deque
-class MyStack(object):
 
+class MyStack:
     def __init__(self):
-        self.q1 = deque()
-        self.q2 = deque()
+        self.q = deque()
 
     def push(self, x):
-        self.q2.append(x)
-        while self.q1:
-            self.q2.append(self.q1.popleft())
-        self.q1, self.q2 = self.q2, self.q1
+        self.q.append(x)
+
+        for _ in range(len(self.q) - 1):
+            self.q.append(self.q.popleft())
 
     def pop(self):
-        if self.empty():
-            return None
-        return self.q1.popleft()
+        return self.q.popleft()
 
     def top(self):
-        if self.empty():
-            return None
-        return self.q1[0]
+        return self.q[0]
 
     def empty(self):
-        return len(self.q1) == 0
+        return not self.q
